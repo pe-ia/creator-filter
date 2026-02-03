@@ -1,0 +1,6 @@
+outs:
+- md5: dec1a73ced50f154b3f0602a2aa49954.dir
+  size: 19837
+  nfiles: 3
+  hash: md5
+  path: processed
