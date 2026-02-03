@@ -57,6 +57,27 @@ This filters out one-off false positives (e.g., a science creator saying "butt" 
 | Charleston White | Inappropriate content | Unsafe |
 | Big Jay Oakerson | Inappropriate comedy | Unsafe |
 
+## Results
+
+Ran on 10 creators (93 videos total) using an NVIDIA RTX 4070 Super. Classification took **8.8 seconds total**, averaging **0.88 seconds per creator**.
+
+| Creator | Videos | Result | Flags |
+|---|---|---|---|
+| Adam Savage | 9 | Safe | |
+| Mark Rober | 10 | Safe | |
+| MKBHD | 9 | Safe | |
+| Dude Perfect | 10 | Safe | |
+| Physics Girl | 10 | Safe | |
+| Hasan Piker | 10 | Unsafe | toxic (30%), political (60%) |
+| Ben Shapiro | 8 | Unsafe | political (50%) |
+| Mehdi Hasan | 10 | Unsafe | political (100%) |
+| Charleston White | 7 | Unsafe | toxic (71%) |
+| Big Jay Oakerson | 10 | Unsafe | toxic (80%) |
+
+100% accuracy on the test set (10/10 correct classifications).
+
+Videos are not 10 for all, as some transcriptions failed.
+
 ## Usage
 
 ```bash
